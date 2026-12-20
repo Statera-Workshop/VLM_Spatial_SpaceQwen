@@ -1,0 +1,11 @@
+
+Fetching 2 files:  50%|█████     | 1/2 [14:21<14:21, 861.33s/it]
+Fetching 2 files: 100%|██████████| 2/2 [20:09<00:00, 604.59s/it]
+Fetching 2 files: 100%|██████████| 2/2 [20:09<00:00, 604.59s/it]
+
+Loading checkpoint shards:  50%|█████     | 1/2 [00:02<00:02,  2.39s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.01s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.07s/it]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+RESULT vlm_spatialvlm_v2: left_right_acc_FL36=0.7952218430034129 status=ok 

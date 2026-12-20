@@ -1,0 +1,66 @@
+{
+  "model": "vlm_spatialvlm_v2",
+  "group": "VLM",
+  "stage": "S-infer",
+  "metric": "left_right_acc_FL36",
+  "value": 0.7952218430034129,
+  "baseline": 0.5,
+  "criteria": {
+    "metric_min": 0.55
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-18 10:13:41",
+  "extra": {
+    "item": "SpatialVLM",
+    "hf": "remyxai/SpaceQwen2.5-VL-3B-Instruct",
+    "transformers": "4.57.6",
+    "questions": 293,
+    "parse_rate": 1.0,
+    "examples": [
+      {
+        "id": "test_00000",
+        "a": "F",
+        "b": "ankle_boot",
+        "a_left": false,
+        "ans": "no."
+      },
+      {
+        "id": "test_00001",
+        "a": "J",
+        "b": "Y",
+        "a_left": true,
+        "ans": "yes."
+      },
+      {
+        "id": "test_00002",
+        "a": "I",
+        "b": "Q",
+        "a_left": false,
+        "ans": "yes."
+      },
+      {
+        "id": "test_00003",
+        "a": "shirt",
+        "b": "ankle_boot",
+        "a_left": true,
+        "ans": "yes."
+      },
+      {
+        "id": "test_00004",
+        "a": "W",
+        "b": "C",
+        "a_left": false,
+        "ans": "no."
+      }
+    ],
+    "sec_per_question": 0.315,
+    "peak_vram_gb": 3.14,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.368,
+  "end": "2026-12-18 10:35:46"
+}
